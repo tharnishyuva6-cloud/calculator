@@ -1,0 +1,46 @@
+.fl
+{
+   display: flex;
+   padding: none;
+}
+.sl
+{
+    display: flex;
+   padding: none;
+}
+.tl
+{
+    display: flex;
+   padding: none;
+}
+.fol
+{
+    display: flex;
+   padding: none;
+}
+.fil
+{
+    display: flex;
+   padding: none;
+}
+button
+{
+   width: 60px;
+   height: 60px;
+}
+#display
+{
+   width: 232px;
+   height: 60px;
+   text-align: right;
+   font-size: 25px;
+}
+body
+{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   margin: 0px;
+
+}
