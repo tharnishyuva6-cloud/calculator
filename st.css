@@ -25,15 +25,28 @@
 }
 button
 {
-   width: 60px;
-   height: 60px;
+   padding-bottom: ;
+   width: 70px;
+   height: 70px;
+   font-size: 20px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   border-radius: 10px;
+   border-style: double;
 }
 #display
 {
-   width: 232px;
-   height: 60px;
+   
+   width: 272px;
+   height: 70px;
    text-align: right;
    font-size: 25px;
+   margin: 1px;
+   border-radius: 10px;
+   border: 2px;
+   border-style: double;
+   background-color: lightgray;
+   
+
 }
 body
 {
@@ -42,5 +55,30 @@ body
    align-items: center;
    height: 100vh;
    margin: 0px;
-
+   
 }
+
+button:hover
+{
+   background-color: cyan;
+   color: black;
+}
+.eq , .ac
+{
+   background-color: greenyellow;
+}
+.br,.pa,.di,.da,.ds,.dp,.su
+{
+   background-color: gray;
+   color: aliceblue;
+}
+.seven,.d8,.d9,.d4,.d5,.d6,.d1,.d2,.d3,.d0
+{
+   background-color: tan;
+}
+.df
+{
+   background-color: gray;
+   color: aliceblue;
+}
+
