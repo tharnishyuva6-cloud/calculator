@@ -44,7 +44,7 @@ button
    border-radius: 10px;
    border: 2px;
    border-style: double;
-   background-color: lightgray;
+   background-color: lightyellow;
    
 
 }
@@ -63,22 +63,29 @@ button:hover
    background-color: cyan;
    color: black;
 }
-.eq , .ac
+.eq 
 {
    background-color: greenyellow;
 }
-.br,.pa,.di,.da,.ds,.dp,.su
+.br,.pa,.da,.ds,.dp,.su
 {
-   background-color: gray;
+   background-color: grey;
    color: aliceblue;
 }
 .seven,.d8,.d9,.d4,.d5,.d6,.d1,.d2,.d3,.d0
 {
-   background-color: tan;
+   background-color: lightsalmon;
 }
 .df
 {
-   background-color: gray;
+   background-color: grey;
    color: aliceblue;
+}
+.ac{
+   background-color: red;
+}
+.di
+{
+   background-color: green;
 }
 
